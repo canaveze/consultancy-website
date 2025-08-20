@@ -1,0 +1,92 @@
+:root {
+ --main-color: hashtag#d3ad7f; /* Define a variável CSS --main-color com valor dourado */
+ --black: hashtag#ffffff; /* Define a variável --black com branco (provavelmente para ser usada como cor) */
+ --bg: hashtag#fff; /* Define a variável --bg com branco para fundo */
+ --border: 0.1rem solid hashtag#d3ad7f; /* Define a variável --border como borda fina sólida dourada */
+ font-size: 15px; /* Define o tamanho base da fonte para 20 pixels */
+}
+
+* {
+ margin: 0; /* Remove margens padrão de todos os elementos */
+ padding: 0; /* Remove o padding padrão de todos os elementos */
+ outline: 0; /* Remove o contorno (outline) padrão */
+ border: none; /* Remove bordas padrão */
+ text-decoration: none; /* Remove decorações de texto (ex: sublinhado) */
+ text-transform: capitalize; /* Transforma a primeira letra de cada palavra em maiúscula */
+ transition: 0.05s linear; /* Aplica uma transição linear rápida (50ms) em propriedades que mudam */
+} 
+
+body {
+ background-image: url('img/background.png');
+ background-size: cover;
+ background-position: center;
+ background-repeat: no-repeat;
+ margin: 0;
+ height: 100vh; /* Remove margens padrão do body */
+}
+
+section {
+ padding: 3rem 2rem; /* Define espaçamento interno: 3rem vertical, 2rem horizontal */
+ margin: 0 auto; /* Centraliza a seção horizontalmente */
+ max-width: 1200px; /* Limita largura máxima da seção a 1200px */
+}
+
+.header {
+ position: fixed; /* Fixa o header no topo da página */
+ top: 0; /* Posiciona no topo da viewport */
+ left: 0; /* Alinha à esquerda da viewport */
+ right: 0; /* Alinha à direita da viewport */
+ z-index: 99; /* Garante que o header fique acima de outros elementos */
+ border-bottom: var(--border); /* Aplica borda inferior usando a variável */
+ background: rgba(255, 255, 255, 0.2); /* Fundo branco com transparência */
+ backdrop-filter: blur(2px); /* Aplica desfoque no conteúdo atrás do header */
+ -webkit-backdrop-filter: blur(20px); /* Suporte ao efeito para Safari */
+}
+
+.header section {
+ padding: 0.75rem 2rem; /* Espaçamento interno (vertical 0.75rem, horizontal 2rem) */
+ display: flex; /* Usa flexbox para posicionar conteúdo em linha */
+ align-items: center; /* Centraliza verticalmente os itens */
+ justify-content: space-between; /* Distribui itens com espaço igual entre eles */
+ padding: 1.5rem 2rem; /* (Linha sobrescreve a anterior) Define padding vertical 1.5rem, horizontal 2rem */
+}
+
+.navbar {
+ display: flex; /* Organiza os links do menu em linha com flexbox */
+}
+
+.navbar a {
+ justify-content: center; /* Tenta centralizar conteúdo dentro do link (não aplicável diretamente em <a>) */
+ gap: 2rem; /* Espaçamento entre elementos internos do link (não aplicável em <a> simples) */
+ margin: 0 1rem; /* Margem horizontal de 1rem nos links */
+ font-size: 1.8rem; /* Define tamanho da fonte como 1.8rem */
+ color: #000000; /* Cor do texto preta */
+}
+
+.navbar a:hover {
+ color: var(--main-color); /* Muda a cor do texto para a cor principal no hover */
+ border-bottom: 0.1rem solid var(--main-color); /* Adiciona borda inferior dourada no hover */
+ padding-bottom: 0.5rem; /* Espaçamento inferior para destacar a borda */
+ font-size: 2rem; /* Aumenta o tamanho da fonte no hover */
+}
+
+.icons img {
+ cursor: pointer; /* Cursor muda para pointer ao passar sobre a imagem */
+ position: absolute; /* Posiciona a imagem de forma absoluta */
+ right: 10%; /* Afasta a imagem 10% da borda direita da viewport */
+ display: flex; 
+ top: 0;
+ transform: translateY(50px); /* sobe 5px */
+}
+
+.icons img:hover {
+ width: 31px; /* Aumenta a largura da imagem ao passar o mouse */
+ height: 31px; /* Aumenta a altura da imagem ao passar o mouse */
+}
+
+.logo img {
+ width: 80px; /* Define largura do logo como 80 pixels */
+ height: auto; /* Mantém proporção original da imagem */
+ display: block; /* Remove espaços indesejados em imagens inline */
+ filter: brightness(0) saturate(100%); /* Aplica filtro para deixar a imagem preta */
+}
